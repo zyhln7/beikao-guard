@@ -1,0 +1,3488 @@
+{
+  "sys_user": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password_hash": "pbkdf2_sha256$100000$79c0eb80f098eaec73158bf5152aed47$a18fd6bf1f0719d7109951b091019154624ae7074ff512a299ef028ec134efdf",
+      "real_name": "王建国",
+      "nickname": "系统管理员",
+      "phone": "13900000001",
+      "email": "admin@example.edu.cn",
+      "gender": 1,
+      "role_code": "admin",
+      "exam_type": null,
+      "prep_stage": null,
+      "target_exam_date": null,
+      "privacy_level": 0,
+      "emergency_contact_name": null,
+      "emergency_contact_phone": null,
+      "title_specialty": "平台治理与心理数据合规管理",
+      "status": 1,
+      "last_login_at": "2026-12-24 16:25:13",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:25:13",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "username": "counselor",
+      "password_hash": "pbkdf2_sha256$100000$2cc0efbeeb7be24001640e37a5240e34$5afd4fc1c451098579676d70fe6a44122157b7bb539d7d88185232f7ae0db11c",
+      "real_name": "林知微",
+      "nickname": "林老师",
+      "phone": "13900000002",
+      "email": "linzw@example.edu.cn",
+      "gender": 2,
+      "role_code": "counselor",
+      "exam_type": null,
+      "prep_stage": null,
+      "target_exam_date": null,
+      "privacy_level": 0,
+      "emergency_contact_name": null,
+      "emergency_contact_phone": null,
+      "title_specialty": "国家二级心理咨询师｜考前焦虑与CBT干预",
+      "status": 1,
+      "last_login_at": "2026-12-24 16:09:07",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:09:07",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "username": "counselor2",
+      "password_hash": "pbkdf2_sha256$100000$406698b5c7336caf16a97e185bb6a0e8$7093a7b3139862f7452a090e60567e64315f38585db0838fd9db3f28babe4e28",
+      "real_name": "陈致远",
+      "nickname": "陈老师",
+      "phone": "13900000003",
+      "email": "chenzy@example.edu.cn",
+      "gender": 1,
+      "role_code": "counselor",
+      "exam_type": null,
+      "prep_stage": null,
+      "target_exam_date": null,
+      "privacy_level": 0,
+      "emergency_contact_name": null,
+      "emergency_contact_phone": null,
+      "title_specialty": "高校心理辅导教师｜危机干预与睡眠调节",
+      "status": 1,
+      "last_login_at": "2026-12-23 18:10:00",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 4,
+      "username": "student",
+      "password_hash": "pbkdf2_sha256$100000$84274c572169daf72de779a839ccdb03$1345f2db93a519e60f27891f30f8a3ce20146fadfce9aaeae12d4fa88fb42132",
+      "real_name": "张明远",
+      "nickname": "明远同学",
+      "phone": "13800138001",
+      "email": "zmy@example.edu.cn",
+      "gender": 1,
+      "role_code": "student",
+      "exam_type": "postgraduate",
+      "prep_stage": "sprint",
+      "target_exam_date": "2026-12-26",
+      "privacy_level": 1,
+      "emergency_contact_name": "张宏伟",
+      "emergency_contact_phone": "13700137001",
+      "title_specialty": null,
+      "status": 1,
+      "last_login_at": "2026-12-24 16:23:09",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:23:08",
+      "is_deleted": 0
+    },
+    {
+      "id": 5,
+      "username": "stu_li",
+      "password_hash": "pbkdf2_sha256$100000$54cc440fa1812464c32d43d5c9d9ba9a$cadff016fcd417765f7c3b3f24beac8b19ff70a9d18fdab21fcd847683246316",
+      "real_name": "李思琪",
+      "nickname": "思琪备考中",
+      "phone": "13800138002",
+      "email": "lsq@example.edu.cn",
+      "gender": 2,
+      "role_code": "student",
+      "exam_type": "civil_service",
+      "prep_stage": "mid",
+      "target_exam_date": "2027-03-15",
+      "privacy_level": 2,
+      "emergency_contact_name": "李国强",
+      "emergency_contact_phone": "13700137002",
+      "title_specialty": null,
+      "status": 1,
+      "last_login_at": "2026-12-23 21:20:00",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 6,
+      "username": "stu_wang",
+      "password_hash": "pbkdf2_sha256$100000$bc5ff4fb468e0799b91a1ad48296eab1$e4546a61c1308d6e413abd46a01d7df5dbf8c1ea9b8f80701e2c5c7558cf8991",
+      "real_name": "王浩然",
+      "nickname": "浩然加油",
+      "phone": "13800138003",
+      "email": "whr@example.edu.cn",
+      "gender": 1,
+      "role_code": "student",
+      "exam_type": "postgraduate",
+      "prep_stage": "mid",
+      "target_exam_date": "2027-12-20",
+      "privacy_level": 0,
+      "emergency_contact_name": "王志刚",
+      "emergency_contact_phone": "13700137003",
+      "title_specialty": null,
+      "status": 1,
+      "last_login_at": "2026-12-22 22:05:00",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 7,
+      "username": "stu_zhao",
+      "password_hash": "pbkdf2_sha256$100000$ab40ea3db873c9d611b014ae30c07ec1$ae0bc2c18f2af0c26d06eb8aa9cb8838dc020aa717cb84b95b3ff7ee21133d5b",
+      "real_name": "赵雨桐",
+      "nickname": "雨桐",
+      "phone": "13800138004",
+      "email": "zyt@example.edu.cn",
+      "gender": 2,
+      "role_code": "student",
+      "exam_type": "civil_service",
+      "prep_stage": "sprint",
+      "target_exam_date": "2026-12-29",
+      "privacy_level": 1,
+      "emergency_contact_name": "赵丽华",
+      "emergency_contact_phone": "13700137004",
+      "title_specialty": null,
+      "status": 1,
+      "last_login_at": "2026-12-24 08:40:00",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 8,
+      "username": "stu_chen",
+      "password_hash": "pbkdf2_sha256$100000$27478860e8608dac78447a66fcd4e98d$22949146d227a65504031b9da1d06980fe57f7b66e70b73fbf94cd4046f8e76a",
+      "real_name": "陈子涵",
+      "nickname": "子涵",
+      "phone": "13800138005",
+      "email": "czh@example.edu.cn",
+      "gender": 2,
+      "role_code": "student",
+      "exam_type": "postgraduate",
+      "prep_stage": "early",
+      "target_exam_date": "2027-12-20",
+      "privacy_level": 2,
+      "emergency_contact_name": "陈建平",
+      "emergency_contact_phone": "13700137005",
+      "title_specialty": null,
+      "status": 1,
+      "last_login_at": "2026-12-21 19:00:00",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 9,
+      "username": "stu_zhou",
+      "password_hash": "pbkdf2_sha256$100000$5089c0dd071e7731eb6709c46edf642b$7d2ff01e8016bdd9dd44cecf916107ff2f5ce85c1b30a1e044fb296f13ec556e",
+      "real_name": "周宇轩",
+      "nickname": "宇轩",
+      "phone": "13800138006",
+      "email": "zyx@example.edu.cn",
+      "gender": 1,
+      "role_code": "student",
+      "exam_type": "civil_service",
+      "prep_stage": "early",
+      "target_exam_date": "2027-11-28",
+      "privacy_level": 0,
+      "emergency_contact_name": "周明",
+      "emergency_contact_phone": "13700137006",
+      "title_specialty": null,
+      "status": 1,
+      "last_login_at": "2026-12-23 15:30:00",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 10,
+      "username": "stu_wu",
+      "password_hash": "pbkdf2_sha256$100000$6e265c35c3371780a5d84344de467d7a$5566bed3645a7c52a9552e5dae07d8ec111e950baad0191d7748a8462f5940bb",
+      "real_name": "欧阳雪",
+      "nickname": "小雪备考",
+      "phone": "13800138007",
+      "email": "oyx@example.edu.cn",
+      "gender": 2,
+      "role_code": "student",
+      "exam_type": "postgraduate",
+      "prep_stage": "sprint",
+      "target_exam_date": "2026-12-26",
+      "privacy_level": 1,
+      "emergency_contact_name": "欧阳军",
+      "emergency_contact_phone": "13700137007",
+      "title_specialty": null,
+      "status": 1,
+      "last_login_at": "2026-12-24 07:50:00",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ],
+  "sys_role": [
+    {
+      "id": 1,
+      "role_code": "student",
+      "role_name": "考生用户",
+      "description": "考公/考研备考群体，支持自评打卡、量表测评、压力画像查看、自助调适与隐私授权设置",
+      "status": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "role_code": "counselor",
+      "role_name": "心理咨询师",
+      "description": "负责预警工单认领、排班预约调度、结构化干预记录与高危危机上报转介",
+      "status": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "role_code": "admin",
+      "role_name": "系统管理员",
+      "description": "负责量表题库、评分模型、预警规则、标签体系、态势大屏、权限脱敏与操作审计管理",
+      "status": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ],
+  "sys_permission": [
+    {
+      "id": 1,
+      "perm_code": "student:profile:view",
+      "perm_name": "查看个人压力画像",
+      "module_name": "考生端",
+      "perm_type": "api",
+      "route_path": "/api/v1/demo/student/overview",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "perm_code": "student:privacy:update",
+      "perm_name": "修改个人隐私授权级别",
+      "module_name": "考生端",
+      "perm_type": "api",
+      "route_path": "/api/v1/auth/privacy",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "perm_code": "student:assessment:submit",
+      "perm_name": "提交心理量表测评",
+      "module_name": "考生端",
+      "perm_type": "api",
+      "route_path": "/api/v1/assessments",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 4,
+      "perm_code": "student:checkin:create",
+      "perm_name": "提交每日情绪压力打卡",
+      "module_name": "考生端",
+      "perm_type": "api",
+      "route_path": "/api/v1/checkins",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 5,
+      "perm_code": "counselor:ticket:view",
+      "perm_name": "查看授权范围内预警工单",
+      "module_name": "咨询师端",
+      "perm_type": "api",
+      "route_path": "/api/v1/demo/counselor/tickets",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 6,
+      "perm_code": "counselor:intervention:write",
+      "perm_name": "录入干预跟进记录",
+      "module_name": "咨询师端",
+      "perm_type": "api",
+      "route_path": "/api/v1/interventions",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 7,
+      "perm_code": "counselor:schedule:manage",
+      "perm_name": "管理排班与预约",
+      "module_name": "咨询师端",
+      "perm_type": "api",
+      "route_path": "/api/v1/schedules",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 8,
+      "perm_code": "counselor:crisis:report",
+      "perm_name": "上报高危危机并转介",
+      "module_name": "咨询师端",
+      "perm_type": "api",
+      "route_path": "/api/v1/crisis-referrals",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 9,
+      "perm_code": "admin:dashboard:view",
+      "perm_name": "查看群体心理态势聚合看板",
+      "module_name": "管理端",
+      "perm_type": "api",
+      "route_path": "/api/v1/demo/admin/overview",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 10,
+      "perm_code": "admin:scale:manage",
+      "perm_name": "管理心理量表与题库",
+      "module_name": "管理端",
+      "perm_type": "api",
+      "route_path": "/api/v1/admin/scales",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 11,
+      "perm_code": "admin:rule:manage",
+      "perm_name": "配置预警阈值与标签规则",
+      "module_name": "管理端",
+      "perm_type": "api",
+      "route_path": "/api/v1/admin/warning-rules",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 12,
+      "perm_code": "admin:audit:view",
+      "perm_name": "查阅系统操作审计日志",
+      "module_name": "管理端",
+      "perm_type": "api",
+      "route_path": "/api/v1/admin/audit-logs",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ],
+  "sys_user_role": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "role_id": 3,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "role_id": 2,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "user_id": 3,
+      "role_id": 2,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 4,
+      "user_id": 4,
+      "role_id": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 5,
+      "user_id": 5,
+      "role_id": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 6,
+      "user_id": 6,
+      "role_id": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 7,
+      "user_id": 7,
+      "role_id": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 8,
+      "user_id": 8,
+      "role_id": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 9,
+      "user_id": 9,
+      "role_id": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 10,
+      "user_id": 10,
+      "role_id": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ],
+  "sys_role_permission": [
+    {
+      "id": 1,
+      "role_id": 1,
+      "permission_id": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "role_id": 1,
+      "permission_id": 2,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "role_id": 1,
+      "permission_id": 3,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 4,
+      "role_id": 1,
+      "permission_id": 4,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 5,
+      "role_id": 2,
+      "permission_id": 5,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 6,
+      "role_id": 2,
+      "permission_id": 6,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 7,
+      "role_id": 2,
+      "permission_id": 7,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 8,
+      "role_id": 2,
+      "permission_id": 8,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 9,
+      "role_id": 3,
+      "permission_id": 5,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 10,
+      "role_id": 3,
+      "permission_id": 9,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 11,
+      "role_id": 3,
+      "permission_id": 10,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 12,
+      "role_id": 3,
+      "permission_id": 11,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 13,
+      "role_id": 3,
+      "permission_id": 12,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ],
+  "scale_info": [
+    {
+      "id": 1,
+      "scale_code": "PSS-10",
+      "scale_name": "感知压力量表（PSS-10）",
+      "version": "1.0",
+      "category": "stress",
+      "description": "请回想过去一个月里您在备考与日常生活中的感受，选择最符合实际情况的频率。本量表包含4道反向计分题（第4、5、7、8题）。测评结果仅作自我觉察参考。",
+      "question_count": 10,
+      "min_score": 0,
+      "max_score": 40,
+      "estimate_minutes": 3,
+      "is_enabled": 1,
+      "sort_order": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "scale_code": "GAD-7",
+      "scale_name": "广泛性焦虑自评量表（GAD-7）",
+      "version": "1.0",
+      "category": "anxiety",
+      "description": "请回想过去两周内，您被下列焦虑相关问题困扰的频率。请根据第一直觉客观作答，无对错之分。",
+      "question_count": 7,
+      "min_score": 0,
+      "max_score": 21,
+      "estimate_minutes": 2,
+      "is_enabled": 1,
+      "sort_order": 2,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "scale_code": "PHQ-9",
+      "scale_name": "健康问卷抑郁筛查量表（PHQ-9）",
+      "version": "1.0",
+      "category": "depression",
+      "description": "请回想过去两周内，您被下列情绪与身体低落问题困扰的频率。第9题用于安全关爱筛查，如出现相关困扰，请随时联系咨询师或拨打心理援助热线。",
+      "question_count": 9,
+      "min_score": 0,
+      "max_score": 27,
+      "estimate_minutes": 3,
+      "is_enabled": 1,
+      "sort_order": 3,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ],
+  "scale_question": [
+    {
+      "id": 1,
+      "scale_id": 1,
+      "question_no": 1,
+      "content": "在过去的一个月里，有多少次因为发生意外的事情而感到心烦意乱？",
+      "dimension": "time",
+      "options_json": [
+        {
+          "label": "从不",
+          "score": 0
+        },
+        {
+          "label": "几乎不",
+          "score": 1
+        },
+        {
+          "label": "有时",
+          "score": 2
+        },
+        {
+          "label": "经常",
+          "score": 3
+        },
+        {
+          "label": "总是",
+          "score": 4
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "scale_id": 1,
+      "question_no": 2,
+      "content": "在过去的一个月里，有多少次感到无法控制生活中重要的事情（如复习进度或成绩起伏）？",
+      "dimension": "time",
+      "options_json": [
+        {
+          "label": "从不",
+          "score": 0
+        },
+        {
+          "label": "几乎不",
+          "score": 1
+        },
+        {
+          "label": "有时",
+          "score": 2
+        },
+        {
+          "label": "经常",
+          "score": 3
+        },
+        {
+          "label": "总是",
+          "score": 4
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "scale_id": 1,
+      "question_no": 3,
+      "content": "在过去的一个月里，有多少次感到紧张和压力很大？",
+      "dimension": "load",
+      "options_json": [
+        {
+          "label": "从不",
+          "score": 0
+        },
+        {
+          "label": "几乎不",
+          "score": 1
+        },
+        {
+          "label": "有时",
+          "score": 2
+        },
+        {
+          "label": "经常",
+          "score": 3
+        },
+        {
+          "label": "总是",
+          "score": 4
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 4,
+      "scale_id": 1,
+      "question_no": 4,
+      "content": "在过去的一个月里，有多少次觉得自己能成功应对备考中出现的烦扰问题？",
+      "dimension": "efficacy",
+      "options_json": [
+        {
+          "label": "从不",
+          "score": 0
+        },
+        {
+          "label": "几乎不",
+          "score": 1
+        },
+        {
+          "label": "有时",
+          "score": 2
+        },
+        {
+          "label": "经常",
+          "score": 3
+        },
+        {
+          "label": "总是",
+          "score": 4
+        }
+      ],
+      "is_reverse": 1,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 5,
+      "scale_id": 1,
+      "question_no": 5,
+      "content": "在过去的一个月里，有多少次觉得备考生活正按照您的计划顺利发展？",
+      "dimension": "efficacy",
+      "options_json": [
+        {
+          "label": "从不",
+          "score": 0
+        },
+        {
+          "label": "几乎不",
+          "score": 1
+        },
+        {
+          "label": "有时",
+          "score": 2
+        },
+        {
+          "label": "经常",
+          "score": 3
+        },
+        {
+          "label": "总是",
+          "score": 4
+        }
+      ],
+      "is_reverse": 1,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 6,
+      "scale_id": 1,
+      "question_no": 6,
+      "content": "在过去的一个月里，有多少次觉得自己无法完成所有必须完成的复习任务？",
+      "dimension": "load",
+      "options_json": [
+        {
+          "label": "从不",
+          "score": 0
+        },
+        {
+          "label": "几乎不",
+          "score": 1
+        },
+        {
+          "label": "有时",
+          "score": 2
+        },
+        {
+          "label": "经常",
+          "score": 3
+        },
+        {
+          "label": "总是",
+          "score": 4
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 7,
+      "scale_id": 1,
+      "question_no": 7,
+      "content": "在过去的一个月里，有多少次能够较好地控制自己的烦躁情绪？",
+      "dimension": "efficacy",
+      "options_json": [
+        {
+          "label": "从不",
+          "score": 0
+        },
+        {
+          "label": "几乎不",
+          "score": 1
+        },
+        {
+          "label": "有时",
+          "score": 2
+        },
+        {
+          "label": "经常",
+          "score": 3
+        },
+        {
+          "label": "总是",
+          "score": 4
+        }
+      ],
+      "is_reverse": 1,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 8,
+      "scale_id": 1,
+      "question_no": 8,
+      "content": "在过去的一个月里，有多少次觉得自己能够掌控目前的复习节奏与全局？",
+      "dimension": "efficacy",
+      "options_json": [
+        {
+          "label": "从不",
+          "score": 0
+        },
+        {
+          "label": "几乎不",
+          "score": 1
+        },
+        {
+          "label": "有时",
+          "score": 2
+        },
+        {
+          "label": "经常",
+          "score": 3
+        },
+        {
+          "label": "总是",
+          "score": 4
+        }
+      ],
+      "is_reverse": 1,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 9,
+      "scale_id": 1,
+      "question_no": 9,
+      "content": "在过去的一个月里，有多少次因为遇到超出自己控制的事情而感到生气或挫败？",
+      "dimension": "support",
+      "options_json": [
+        {
+          "label": "从不",
+          "score": 0
+        },
+        {
+          "label": "几乎不",
+          "score": 1
+        },
+        {
+          "label": "有时",
+          "score": 2
+        },
+        {
+          "label": "经常",
+          "score": 3
+        },
+        {
+          "label": "总是",
+          "score": 4
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 10,
+      "scale_id": 1,
+      "question_no": 10,
+      "content": "在过去的一个月里，有多少次感到困难越积越多，以至于自己难以克服？",
+      "dimension": "load",
+      "options_json": [
+        {
+          "label": "从不",
+          "score": 0
+        },
+        {
+          "label": "几乎不",
+          "score": 1
+        },
+        {
+          "label": "有时",
+          "score": 2
+        },
+        {
+          "label": "经常",
+          "score": 3
+        },
+        {
+          "label": "总是",
+          "score": 4
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 11,
+      "scale_id": 2,
+      "question_no": 1,
+      "content": "过去两周内，感到紧张、焦虑或急切",
+      "dimension": "time",
+      "options_json": [
+        {
+          "label": "完全不会",
+          "score": 0
+        },
+        {
+          "label": "好几天",
+          "score": 1
+        },
+        {
+          "label": "超过一半的天数",
+          "score": 2
+        },
+        {
+          "label": "几乎每天",
+          "score": 3
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 12,
+      "scale_id": 2,
+      "question_no": 2,
+      "content": "过去两周内，不能够停止或控制担忧",
+      "dimension": "time",
+      "options_json": [
+        {
+          "label": "完全不会",
+          "score": 0
+        },
+        {
+          "label": "好几天",
+          "score": 1
+        },
+        {
+          "label": "超过一半的天数",
+          "score": 2
+        },
+        {
+          "label": "几乎每天",
+          "score": 3
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 13,
+      "scale_id": 2,
+      "question_no": 3,
+      "content": "过去两周内，对各种各样的事情担忧过多",
+      "dimension": "time",
+      "options_json": [
+        {
+          "label": "完全不会",
+          "score": 0
+        },
+        {
+          "label": "好几天",
+          "score": 1
+        },
+        {
+          "label": "超过一半的天数",
+          "score": 2
+        },
+        {
+          "label": "几乎每天",
+          "score": 3
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 14,
+      "scale_id": 2,
+      "question_no": 4,
+      "content": "过去两周内，很难放松下来",
+      "dimension": "soma",
+      "options_json": [
+        {
+          "label": "完全不会",
+          "score": 0
+        },
+        {
+          "label": "好几天",
+          "score": 1
+        },
+        {
+          "label": "超过一半的天数",
+          "score": 2
+        },
+        {
+          "label": "几乎每天",
+          "score": 3
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 15,
+      "scale_id": 2,
+      "question_no": 5,
+      "content": "过去两周内，由于不安而无法静坐专注学习",
+      "dimension": "load",
+      "options_json": [
+        {
+          "label": "完全不会",
+          "score": 0
+        },
+        {
+          "label": "好几天",
+          "score": 1
+        },
+        {
+          "label": "超过一半的天数",
+          "score": 2
+        },
+        {
+          "label": "几乎每天",
+          "score": 3
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 16,
+      "scale_id": 2,
+      "question_no": 6,
+      "content": "过去两周内，变得容易烦恼或急躁",
+      "dimension": "support",
+      "options_json": [
+        {
+          "label": "完全不会",
+          "score": 0
+        },
+        {
+          "label": "好几天",
+          "score": 1
+        },
+        {
+          "label": "超过一半的天数",
+          "score": 2
+        },
+        {
+          "label": "几乎每天",
+          "score": 3
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 17,
+      "scale_id": 2,
+      "question_no": 7,
+      "content": "过去两周内，感到似乎将有不好的事情发生而害怕",
+      "dimension": "time",
+      "options_json": [
+        {
+          "label": "完全不会",
+          "score": 0
+        },
+        {
+          "label": "好几天",
+          "score": 1
+        },
+        {
+          "label": "超过一半的天数",
+          "score": 2
+        },
+        {
+          "label": "几乎每天",
+          "score": 3
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 18,
+      "scale_id": 3,
+      "question_no": 1,
+      "content": "过去两周内，做事时提不起劲或没有兴趣",
+      "dimension": "efficacy",
+      "options_json": [
+        {
+          "label": "完全不会",
+          "score": 0
+        },
+        {
+          "label": "好几天",
+          "score": 1
+        },
+        {
+          "label": "超过一半的天数",
+          "score": 2
+        },
+        {
+          "label": "几乎每天",
+          "score": 3
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 19,
+      "scale_id": 3,
+      "question_no": 2,
+      "content": "过去两周内，感到心情低落、沮丧或绝望",
+      "dimension": "efficacy",
+      "options_json": [
+        {
+          "label": "完全不会",
+          "score": 0
+        },
+        {
+          "label": "好几天",
+          "score": 1
+        },
+        {
+          "label": "超过一半的天数",
+          "score": 2
+        },
+        {
+          "label": "几乎每天",
+          "score": 3
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 20,
+      "scale_id": 3,
+      "question_no": 3,
+      "content": "过去两周内，入睡困难、睡不安稳或睡眠过多",
+      "dimension": "soma",
+      "options_json": [
+        {
+          "label": "完全不会",
+          "score": 0
+        },
+        {
+          "label": "好几天",
+          "score": 1
+        },
+        {
+          "label": "超过一半的天数",
+          "score": 2
+        },
+        {
+          "label": "几乎每天",
+          "score": 3
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 21,
+      "scale_id": 3,
+      "question_no": 4,
+      "content": "过去两周内，感觉疲倦或没有活力",
+      "dimension": "soma",
+      "options_json": [
+        {
+          "label": "完全不会",
+          "score": 0
+        },
+        {
+          "label": "好几天",
+          "score": 1
+        },
+        {
+          "label": "超过一半的天数",
+          "score": 2
+        },
+        {
+          "label": "几乎每天",
+          "score": 3
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 22,
+      "scale_id": 3,
+      "question_no": 5,
+      "content": "过去两周内，食欲不振或吃得太多",
+      "dimension": "soma",
+      "options_json": [
+        {
+          "label": "完全不会",
+          "score": 0
+        },
+        {
+          "label": "好几天",
+          "score": 1
+        },
+        {
+          "label": "超过一半的天数",
+          "score": 2
+        },
+        {
+          "label": "几乎每天",
+          "score": 3
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 23,
+      "scale_id": 3,
+      "question_no": 6,
+      "content": "过去两周内，觉得自己很糟，或觉得自己很失败、让家人失望",
+      "dimension": "efficacy",
+      "options_json": [
+        {
+          "label": "完全不会",
+          "score": 0
+        },
+        {
+          "label": "好几天",
+          "score": 1
+        },
+        {
+          "label": "超过一半的天数",
+          "score": 2
+        },
+        {
+          "label": "几乎每天",
+          "score": 3
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 24,
+      "scale_id": 3,
+      "question_no": 7,
+      "content": "过去两周内，对复习、阅读或看课程视频等事情难以集中注意力",
+      "dimension": "load",
+      "options_json": [
+        {
+          "label": "完全不会",
+          "score": 0
+        },
+        {
+          "label": "好几天",
+          "score": 1
+        },
+        {
+          "label": "超过一半的天数",
+          "score": 2
+        },
+        {
+          "label": "几乎每天",
+          "score": 3
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 25,
+      "scale_id": 3,
+      "question_no": 8,
+      "content": "过去两周内，动作或说话速度慢到别人已察觉，或相反地烦躁坐立不安",
+      "dimension": "soma",
+      "options_json": [
+        {
+          "label": "完全不会",
+          "score": 0
+        },
+        {
+          "label": "好几天",
+          "score": 1
+        },
+        {
+          "label": "超过一半的天数",
+          "score": 2
+        },
+        {
+          "label": "几乎每天",
+          "score": 3
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 0,
+      "crisis_threshold": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 26,
+      "scale_id": 3,
+      "question_no": 9,
+      "content": "过去两周内，有不如死掉或用某种方式伤害自己的念头",
+      "dimension": "support",
+      "options_json": [
+        {
+          "label": "完全不会",
+          "score": 0
+        },
+        {
+          "label": "好几天",
+          "score": 1
+        },
+        {
+          "label": "超过一半的天数",
+          "score": 2
+        },
+        {
+          "label": "几乎每天",
+          "score": 3
+        }
+      ],
+      "is_reverse": 0,
+      "is_crisis_item": 1,
+      "crisis_threshold": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ],
+  "scale_norm_rule": [
+    {
+      "id": 1,
+      "scale_id": 1,
+      "level_name": "压力状态平稳",
+      "min_score": 0,
+      "max_score": 13,
+      "warning_level": 0,
+      "interpretation": "近期感知压力处于较低水平，整体节奏把握较为稳健。",
+      "suggestion": "请继续保持规律作息与适度休息，每周留出固定放松时段。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "scale_id": 1,
+      "level_name": "轻度感知压力",
+      "min_score": 14,
+      "max_score": 21,
+      "warning_level": 1,
+      "interpretation": "近期感受到一定的备考负荷，这在冲刺或阶段切换期十分常见。",
+      "suggestion": "建议拆分每日任务清单，尝试每天 10 分钟正念呼吸练习并保证 7 小时睡眠。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "scale_id": 1,
+      "level_name": "中度感知压力",
+      "min_score": 22,
+      "max_score": 26,
+      "warning_level": 2,
+      "interpretation": "近期压力累积较明显，可能已开始影响专注效率与情绪恢复。",
+      "suggestion": "建议适当下调近期完美主义预期，可预约学校心理咨询师聊聊当前备考节奏。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 4,
+      "scale_id": 1,
+      "level_name": "高度感知压力",
+      "min_score": 27,
+      "max_score": 40,
+      "warning_level": 3,
+      "interpretation": "近期处于高负荷紧绷状态，身心都在向您发出需要休整与支持的信号。",
+      "suggestion": "请先暂停高强度刷题，及时联系心理咨询师获得一对一支持，必要时寻求家人陪伴。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 5,
+      "scale_id": 2,
+      "level_name": "焦虑处于正常范围",
+      "min_score": 0,
+      "max_score": 4,
+      "warning_level": 0,
+      "interpretation": "近期几乎未被明显焦虑情绪困扰，心态较为平和。",
+      "suggestion": "保持当前复习节律，遇到波动时可用深呼吸快速安抚。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 6,
+      "scale_id": 2,
+      "level_name": "轻度焦虑关注",
+      "min_score": 5,
+      "max_score": 9,
+      "warning_level": 1,
+      "interpretation": "近期偶有紧张担忧，属于面对重要考试时的正常心理提醒。",
+      "suggestion": "可使用“担忧记录纸”写下可控与不可控事项，并配合渐进式肌肉放松。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 7,
+      "scale_id": 2,
+      "level_name": "中度焦虑预警",
+      "min_score": 10,
+      "max_score": 14,
+      "warning_level": 2,
+      "interpretation": "近期焦虑持续时间较长，可能伴随难以静心或入睡变慢。",
+      "suggestion": "建议减少无效熬夜与横向攀比，主动预约心理咨询师开展认知调适。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 8,
+      "scale_id": 2,
+      "level_name": "重度焦虑高危",
+      "min_score": 15,
+      "max_score": 21,
+      "warning_level": 3,
+      "interpretation": "近期焦虑程度较重，已明显影响正常备考与生活体验。",
+      "suggestion": "请优先照顾身心健康，尽快联系专业心理咨询师或拨打 24 小时心理援助热线寻求支持。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 9,
+      "scale_id": 3,
+      "level_name": "情绪状态良好",
+      "min_score": 0,
+      "max_score": 4,
+      "warning_level": 0,
+      "interpretation": "近期情绪能量较为稳定，对备考日常保持着基本的兴趣与节奏。",
+      "suggestion": "继续维持良好睡眠、户外散步与社会联结。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 10,
+      "scale_id": 3,
+      "level_name": "轻度情绪低落",
+      "min_score": 5,
+      "max_score": 9,
+      "warning_level": 1,
+      "interpretation": "近期可能感到些许疲惫或动力波动，建议给自己一点缓冲空间。",
+      "suggestion": "尝试每天记录一件微小成就，并与信任的朋友或研友适度倾诉。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 11,
+      "scale_id": 3,
+      "level_name": "中度抑郁倾向预警",
+      "min_score": 10,
+      "max_score": 14,
+      "warning_level": 2,
+      "interpretation": "近期低落与倦怠感持续偏高，专注与自我评价可能受到影响。",
+      "suggestion": "建议尽快预约心理咨询师进行支持性会谈，切勿独自硬扛。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 12,
+      "scale_id": 3,
+      "level_name": "中重度/重度抑郁高危",
+      "min_score": 15,
+      "max_score": 27,
+      "warning_level": 3,
+      "interpretation": "近期情绪能量明显耗竭，您现在不需要一个人面对这一切。",
+      "suggestion": "请立即联系专业心理咨询师、身边信任的亲友或前往正规医疗机构心理科获取专业评估与陪伴。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ],
+  "assessment_record": [
+    {
+      "id": 1,
+      "user_id": 4,
+      "scale_id": 1,
+      "scale_code": "PSS-10",
+      "answers_json": {
+        "1": 3,
+        "2": 3,
+        "3": 4,
+        "4": 1,
+        "5": 1,
+        "6": 3,
+        "7": 2,
+        "8": 1,
+        "9": 3,
+        "10": 3
+      },
+      "total_score": 26,
+      "dimension_scores_json": {
+        "time_anxiety": 75,
+        "academic_load": 83,
+        "self_efficacy": 31,
+        "social_support": 50,
+        "somatic_symptom": 70
+      },
+      "level_name": "中度感知压力",
+      "warning_level": 2,
+      "crisis_triggered": 0,
+      "report_summary": "考研冲刺阶段感知压力偏高，任务紧迫感与时间失控感较为突出。",
+      "advice_text": "建议拆分剩余天数任务清单，并优先预约心理咨询师进行一次考前减压梳理。",
+      "duration_seconds": 195,
+      "created_at": "2026-12-23 20:10:00",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "user_id": 4,
+      "scale_id": 2,
+      "scale_code": "GAD-7",
+      "answers_json": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 1,
+        "6": 2,
+        "7": 1
+      },
+      "total_score": 12,
+      "dimension_scores_json": {
+        "time_anxiety": 78,
+        "academic_load": 55,
+        "self_efficacy": 45,
+        "social_support": 48,
+        "somatic_symptom": 67
+      },
+      "level_name": "中度焦虑预警",
+      "warning_level": 2,
+      "crisis_triggered": 0,
+      "report_summary": "考前两周焦虑水平持续在中等区间，伴随放松困难与易烦躁。",
+      "advice_text": "睡前减少看群内焦虑信息，使用 4-7-8 呼吸练习帮助神经系统降温。",
+      "duration_seconds": 112,
+      "created_at": "2026-12-24 09:50:00",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "user_id": 5,
+      "scale_id": 1,
+      "scale_code": "PSS-10",
+      "answers_json": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "7": 3,
+        "8": 2,
+        "9": 1,
+        "10": 2
+      },
+      "total_score": 18,
+      "dimension_scores_json": {
+        "time_anxiety": 52,
+        "academic_load": 58,
+        "self_efficacy": 56,
+        "social_support": 68,
+        "somatic_symptom": 48
+      },
+      "level_name": "轻度感知压力",
+      "warning_level": 1,
+      "crisis_triggered": 0,
+      "report_summary": "考公中期复习阶段压力轻度上扬，整体自我控制感仍较稳定。",
+      "advice_text": "保持每周半天户外放松时间，避免因单次模考题难而自我否定。",
+      "duration_seconds": 168,
+      "created_at": "2026-12-22 19:30:00",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 4,
+      "user_id": 6,
+      "scale_id": 1,
+      "scale_code": "PSS-10",
+      "answers_json": {
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 3,
+        "6": 1,
+        "7": 3,
+        "8": 3,
+        "9": 1,
+        "10": 1
+      },
+      "total_score": 11,
+      "dimension_scores_json": {
+        "time_anxiety": 32,
+        "academic_load": 38,
+        "self_efficacy": 75,
+        "social_support": 76,
+        "somatic_symptom": 28
+      },
+      "level_name": "压力状态平稳",
+      "warning_level": 0,
+      "crisis_triggered": 0,
+      "report_summary": "备考压力控制良好，自我效能感与时间掌控感较强。",
+      "advice_text": "继续维持健康复习节奏，做好阶段复盘。",
+      "duration_seconds": 150,
+      "created_at": "2026-12-20 14:20:00",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 5,
+      "user_id": 7,
+      "scale_id": 2,
+      "scale_code": "GAD-7",
+      "answers_json": {
+        "1": 3,
+        "2": 2,
+        "3": 3,
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "7": 2
+      },
+      "total_score": 16,
+      "dimension_scores_json": {
+        "time_anxiety": 89,
+        "academic_load": 76,
+        "self_efficacy": 36,
+        "social_support": 42,
+        "somatic_symptom": 78
+      },
+      "level_name": "重度焦虑高危",
+      "warning_level": 3,
+      "crisis_triggered": 0,
+      "report_summary": "省考/国考临近，多项焦虑症状几乎每天出现，身心负荷已达高位。",
+      "advice_text": "请立即联系咨询师开展干预支持，必要时暂缓高强度刷题并寻求亲友陪伴。",
+      "duration_seconds": 124,
+      "created_at": "2026-12-24 08:15:00",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 6,
+      "user_id": 7,
+      "scale_id": 3,
+      "scale_code": "PHQ-9",
+      "answers_json": {
+        "1": 2,
+        "2": 2,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 1,
+        "9": 0
+      },
+      "total_score": 17,
+      "dimension_scores_json": {
+        "time_anxiety": 82,
+        "academic_load": 74,
+        "self_efficacy": 34,
+        "social_support": 45,
+        "somatic_symptom": 86
+      },
+      "level_name": "中重度/重度抑郁高危",
+      "warning_level": 3,
+      "crisis_triggered": 0,
+      "report_summary": "近期低落疲惫与睡眠困扰明显叠加，虽未触发自伤筛查项，但需高度关爱。",
+      "advice_text": "已自动升级为高危预警工单，请尽快与值班心理咨询师面对面沟通。",
+      "duration_seconds": 180,
+      "created_at": "2026-12-24 08:25:00",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 7,
+      "user_id": 8,
+      "scale_id": 3,
+      "scale_code": "PHQ-9",
+      "answers_json": {
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 1,
+        "5": 0,
+        "6": 0,
+        "7": 1,
+        "8": 0,
+        "9": 0
+      },
+      "total_score": 3,
+      "dimension_scores_json": {
+        "time_anxiety": 26,
+        "academic_load": 30,
+        "self_efficacy": 82,
+        "social_support": 80,
+        "somatic_symptom": 22
+      },
+      "level_name": "情绪状态良好",
+      "warning_level": 0,
+      "crisis_triggered": 0,
+      "report_summary": "早期准备阶段情绪稳定，生活与复习平衡度较高。",
+      "advice_text": "继续保持轻松而有规律的积累节奏。",
+      "duration_seconds": 135,
+      "created_at": "2026-12-21 18:45:00",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 8,
+      "user_id": 9,
+      "scale_id": 2,
+      "scale_code": "GAD-7",
+      "answers_json": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 0,
+        "5": 1,
+        "6": 0,
+        "7": 0
+      },
+      "total_score": 4,
+      "dimension_scores_json": {
+        "time_anxiety": 33,
+        "academic_load": 35,
+        "self_efficacy": 72,
+        "social_support": 74,
+        "somatic_symptom": 24
+      },
+      "level_name": "焦虑处于正常范围",
+      "warning_level": 0,
+      "crisis_triggered": 0,
+      "report_summary": "目前焦虑感较低，适应早期备考节奏较快。",
+      "advice_text": "建议定期每两周复测一次以跟踪状态变化。",
+      "duration_seconds": 98,
+      "created_at": "2026-12-19 16:00:00",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 9,
+      "user_id": 10,
+      "scale_id": 3,
+      "scale_code": "PHQ-9",
+      "answers_json": {
+        "1": 2,
+        "2": 3,
+        "3": 3,
+        "4": 2,
+        "5": 1,
+        "6": 3,
+        "7": 2,
+        "8": 1,
+        "9": 1
+      },
+      "total_score": 18,
+      "dimension_scores_json": {
+        "time_anxiety": 88,
+        "academic_load": 85,
+        "self_efficacy": 25,
+        "social_support": 30,
+        "somatic_symptom": 82
+      },
+      "level_name": "中重度/重度抑郁高危",
+      "warning_level": 3,
+      "crisis_triggered": 1,
+      "report_summary": "PHQ-9 总分偏高且第 9 题命中安全关爱筛查项，触发高危一票否决保护机制。",
+      "advice_text": "请立刻与专业心理咨询师联系或拨打 24 小时心理援助热线 12356，您并不孤单。",
+      "duration_seconds": 162,
+      "created_at": "2026-12-23 23:10:00",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 10,
+      "user_id": 5,
+      "scale_id": 2,
+      "scale_code": "GAD-7",
+      "answers_json": {
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 0
+      },
+      "total_score": 7,
+      "dimension_scores_json": {
+        "time_anxiety": 58,
+        "academic_load": 50,
+        "self_efficacy": 60,
+        "social_support": 65,
+        "somatic_symptom": 46
+      },
+      "level_name": "轻度焦虑关注",
+      "warning_level": 1,
+      "crisis_triggered": 0,
+      "report_summary": "近期对行测提速有所担忧，轻度焦虑属于正常备考提示。",
+      "advice_text": "尝试拆分错题专题，每日限定复盘时长。",
+      "duration_seconds": 106,
+      "created_at": "2026-12-23 20:50:00",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 11,
+      "user_id": 4,
+      "scale_id": 1,
+      "scale_code": "PSS-10",
+      "answers_json": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0
+      },
+      "total_score": 16,
+      "dimension_scores_json": {
+        "time_anxiety": 0,
+        "academic_load": 0,
+        "self_efficacy": 0,
+        "social_support": 100
+      },
+      "level_name": "轻度感知压力",
+      "warning_level": 1,
+      "crisis_triggered": 0,
+      "report_summary": "近期感受到一定的备考负荷，这在冲刺或阶段切换期十分常见。",
+      "advice_text": "建议拆分每日任务清单，尝试每天 10 分钟正念呼吸练习并保证 7 小时睡眠。",
+      "duration_seconds": 8,
+      "created_at": "2026-12-24 16:23:59",
+      "updated_at": "2026-12-24 16:23:59",
+      "is_deleted": 0
+    },
+    {
+      "id": 12,
+      "user_id": 4,
+      "scale_id": 1,
+      "scale_code": "PSS-10",
+      "answers_json": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 4,
+        "5": 4,
+        "6": 0,
+        "7": 4,
+        "8": 4,
+        "9": 0,
+        "10": 0
+      },
+      "total_score": 0,
+      "dimension_scores_json": {
+        "time_anxiety": 0,
+        "academic_load": 0,
+        "self_efficacy": 100,
+        "social_support": 100
+      },
+      "level_name": "压力状态平稳",
+      "warning_level": 0,
+      "crisis_triggered": 0,
+      "report_summary": "近期感知压力处于较低水平，整体节奏把握较为稳健。",
+      "advice_text": "请继续保持规律作息与适度休息，每周留出固定放松时段。",
+      "duration_seconds": 24,
+      "created_at": "2026-12-24 16:24:29",
+      "updated_at": "2026-12-24 16:24:29",
+      "is_deleted": 0
+    }
+  ],
+  "daily_checkin": [
+    {
+      "id": 1,
+      "user_id": 4,
+      "checkin_date": "2026-12-20",
+      "stress_score": 6,
+      "mood_tag": "紧张",
+      "energy_score": 6,
+      "somatic_symptoms_json": [
+        "疲惫"
+      ],
+      "trigger_event": "政治背诵进度偏慢",
+      "mood_diary": "今天背完马原还是感觉容易混，晚上翻来覆去想了挺久。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "user_id": 4,
+      "checkin_date": "2026-12-21",
+      "stress_score": 7,
+      "mood_tag": "焦虑",
+      "energy_score": 5,
+      "somatic_symptoms_json": [
+        "失眠",
+        "疲惫"
+      ],
+      "trigger_event": "专业课模考卡壳",
+      "mood_diary": "下午模考大题卡了二十分钟，心态有点崩，回宿舍不想说话。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "user_id": 4,
+      "checkin_date": "2026-12-22",
+      "stress_score": 8,
+      "mood_tag": "烦躁",
+      "energy_score": 4,
+      "somatic_symptoms_json": [
+        "失眠",
+        "头晕"
+      ],
+      "trigger_event": "二战对比压力",
+      "mood_diary": "看到同学都定好去向了，自己还没把握，晚上两点多才睡着。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 4,
+      "user_id": 4,
+      "checkin_date": "2026-12-23",
+      "stress_score": 8,
+      "mood_tag": "焦虑",
+      "energy_score": 4,
+      "somatic_symptoms_json": [
+        "失眠",
+        "心悸",
+        "疲惫"
+      ],
+      "trigger_event": "距初试不足3天",
+      "mood_diary": "做最后一套预测卷心里咚咚跳，手心有点冒汗，希望能稳住。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 5,
+      "user_id": 4,
+      "checkin_date": "2026-12-24",
+      "stress_score": 9,
+      "mood_tag": "紧绷",
+      "energy_score": 3,
+      "somatic_symptoms_json": [
+        "失眠",
+        "心悸",
+        "胃部不适"
+      ],
+      "trigger_event": "考前冲刺失眠",
+      "mood_diary": "凌晨三点醒来再没睡着，脑子里一直在过公式，想找老师聊聊缓解一下。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 6,
+      "user_id": 5,
+      "checkin_date": "2026-12-23",
+      "stress_score": 6,
+      "mood_tag": "平稳",
+      "energy_score": 6,
+      "somatic_symptoms_json": [
+        "肩颈酸痛"
+      ],
+      "trigger_event": "行测资料分析提速慢",
+      "mood_diary": "速度比昨天快了两分钟，继续保持，不要太着急。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 7,
+      "user_id": 6,
+      "checkin_date": "2026-12-22",
+      "stress_score": 3,
+      "mood_tag": "充实",
+      "energy_score": 8,
+      "somatic_symptoms_json": [],
+      "trigger_event": "完成一周计划复盘",
+      "mood_diary": "早睡早起状态不错，英语阅读正确率稳步上升。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 8,
+      "user_id": 7,
+      "checkin_date": "2026-12-24",
+      "stress_score": 9,
+      "mood_tag": "低落",
+      "energy_score": 2,
+      "somatic_symptoms_json": [
+        "失眠",
+        "心悸",
+        "头晕"
+      ],
+      "trigger_event": "省考/国考连轴冲刺",
+      "mood_diary": "感觉所有题都像没背过一样，心里发慌，很怕再次落榜。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 9,
+      "user_id": 8,
+      "checkin_date": "2026-12-21",
+      "stress_score": 4,
+      "mood_tag": "平静",
+      "energy_score": 8,
+      "somatic_symptoms_json": [],
+      "trigger_event": "制定年度复习计划",
+      "mood_diary": "刚启动不久，每天按部就班，晚饭后去操场走了三圈很舒服。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 10,
+      "user_id": 10,
+      "checkin_date": "2026-12-23",
+      "stress_score": 10,
+      "mood_tag": "低落",
+      "energy_score": 2,
+      "somatic_symptoms_json": [
+        "失眠",
+        "心悸",
+        "食欲不振"
+      ],
+      "trigger_event": "严重自责与无助感",
+      "mood_diary": "熬夜到凌晨四点，觉得自己辜负了家里人的期待，整个人快撑不住了。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ],
+  "study_sleep_log": [
+    {
+      "id": 1,
+      "user_id": 4,
+      "log_date": "2026-12-21",
+      "study_hours": 11.5,
+      "sleep_hours": 5.5,
+      "bed_time": "01:30",
+      "wake_time": "07:00",
+      "regularity_score": 52,
+      "mock_subject": "数学二",
+      "mock_score": 92.0,
+      "mock_delta": -14.0,
+      "data_source": "manual",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "user_id": 4,
+      "log_date": "2026-12-22",
+      "study_hours": 12.0,
+      "sleep_hours": 5.0,
+      "bed_time": "02:10",
+      "wake_time": "07:10",
+      "regularity_score": 46,
+      "mock_subject": "英语二",
+      "mock_score": 66.5,
+      "mock_delta": -5.5,
+      "data_source": "manual",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "user_id": 4,
+      "log_date": "2026-12-23",
+      "study_hours": 10.5,
+      "sleep_hours": 4.8,
+      "bed_time": "02:30",
+      "wake_time": "07:18",
+      "regularity_score": 42,
+      "mock_subject": "专业课",
+      "mock_score": 108.0,
+      "mock_delta": -8.0,
+      "data_source": "manual",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 4,
+      "user_id": 5,
+      "log_date": "2026-12-23",
+      "study_hours": 8.5,
+      "sleep_hours": 7.0,
+      "bed_time": "23:30",
+      "wake_time": "06:30",
+      "regularity_score": 78,
+      "mock_subject": "行测",
+      "mock_score": 68.5,
+      "mock_delta": 2.5,
+      "data_source": "manual",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 5,
+      "user_id": 6,
+      "log_date": "2026-12-22",
+      "study_hours": 8.0,
+      "sleep_hours": 7.5,
+      "bed_time": "23:00",
+      "wake_time": "06:30",
+      "regularity_score": 88,
+      "mock_subject": "英语一",
+      "mock_score": 71.0,
+      "mock_delta": 4.0,
+      "data_source": "manual",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 6,
+      "user_id": 7,
+      "log_date": "2026-12-24",
+      "study_hours": 12.5,
+      "sleep_hours": 4.5,
+      "bed_time": "02:40",
+      "wake_time": "07:10",
+      "regularity_score": 38,
+      "mock_subject": "申论",
+      "mock_score": 56.0,
+      "mock_delta": -12.0,
+      "data_source": "manual",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 7,
+      "user_id": 8,
+      "log_date": "2026-12-21",
+      "study_hours": 5.5,
+      "sleep_hours": 8.0,
+      "bed_time": "22:50",
+      "wake_time": "06:50",
+      "regularity_score": 92,
+      "mock_subject": null,
+      "mock_score": null,
+      "mock_delta": null,
+      "data_source": "manual",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 8,
+      "user_id": 10,
+      "log_date": "2026-12-23",
+      "study_hours": 13.0,
+      "sleep_hours": 4.0,
+      "bed_time": "03:30",
+      "wake_time": "07:30",
+      "regularity_score": 30,
+      "mock_subject": "专业课",
+      "mock_score": 84.0,
+      "mock_delta": -18.0,
+      "data_source": "manual",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ],
+  "stress_tag": [
+    {
+      "id": 1,
+      "tag_code": "tag_study_overload",
+      "tag_name": "重度学业超负荷",
+      "category": "cognition",
+      "description": "日均有效学习时长过高且主观负荷得分高",
+      "rule_json": {
+        "study_hours_gte": 11.5,
+        "dim_academic_load_gte": 80
+      },
+      "weight": 1.3,
+      "risk_hint_level": 2,
+      "is_enabled": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "tag_code": "tag_sprint_time_anxiety",
+      "tag_name": "冲刺期时间焦虑",
+      "category": "stage",
+      "description": "距考期不足30天且时间焦虑维度偏高",
+      "rule_json": {
+        "prep_stage": "sprint",
+        "dim_time_anxiety_gte": 75
+      },
+      "weight": 1.25,
+      "risk_hint_level": 2,
+      "is_enabled": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "tag_code": "tag_sleep_disruption",
+      "tag_name": "躯体化失眠高发",
+      "category": "sleep",
+      "description": "近期多次记录入睡困难/早醒且睡眠不足",
+      "rule_json": {
+        "somatic": "失眠",
+        "sleep_hours_lte": 5.5
+      },
+      "weight": 1.35,
+      "risk_hint_level": 2,
+      "is_enabled": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 4,
+      "tag_code": "tag_low_efficacy",
+      "tag_name": "自我效能感滑坡",
+      "category": "cognition",
+      "description": "模考波动后自我怀疑加重，复习信心偏低",
+      "rule_json": {
+        "dim_self_efficacy_lte": 40
+      },
+      "weight": 1.2,
+      "risk_hint_level": 1,
+      "is_enabled": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 5,
+      "tag_code": "tag_social_isolation",
+      "tag_name": "备考社交孤立",
+      "category": "emotion",
+      "description": "长期独自闭关复习，社会支持评分偏低",
+      "rule_json": {
+        "dim_social_support_lte": 40
+      },
+      "weight": 1.15,
+      "risk_hint_level": 1,
+      "is_enabled": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 6,
+      "tag_code": "tag_mock_fluctuation",
+      "tag_name": "模考成绩震荡敏感",
+      "category": "stage",
+      "description": "最近模考成绩下滑超过10分引发情绪波动",
+      "rule_json": {
+        "mock_delta_lte": -10
+      },
+      "weight": 1.1,
+      "risk_hint_level": 1,
+      "is_enabled": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 7,
+      "tag_code": "tag_mood_climbing",
+      "tag_name": "连续压力爬坡",
+      "category": "emotion",
+      "description": "7天滑动窗口内主观压力分连续上升",
+      "rule_json": {
+        "window_days": 7,
+        "consecutive_rise_days": 3
+      },
+      "weight": 1.3,
+      "risk_hint_level": 1,
+      "is_enabled": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 8,
+      "tag_code": "tag_crisis_alert",
+      "tag_name": "危机筛查重点关爱",
+      "category": "emotion",
+      "description": "量表命中安全筛查项，需立即人工关怀介入",
+      "rule_json": {
+        "crisis_item_triggered": true
+      },
+      "weight": 2.0,
+      "risk_hint_level": 3,
+      "is_enabled": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 9,
+      "tag_code": "tag_stable_rhythm",
+      "tag_name": "作息稳健型",
+      "category": "sleep",
+      "description": "睡眠与学习规律度均保持在较高水平",
+      "rule_json": {
+        "regularity_score_gte": 80
+      },
+      "weight": 0.8,
+      "risk_hint_level": 0,
+      "is_enabled": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 10,
+      "tag_code": "tag_resilient_prep",
+      "tag_name": "积极调适型",
+      "category": "cognition",
+      "description": "压力可控且能主动使用放松训练课程",
+      "rule_json": {
+        "overall_score_lt": 55
+      },
+      "weight": 0.7,
+      "risk_hint_level": 0,
+      "is_enabled": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ],
+  "user_stress_profile": [
+    {
+      "id": 1,
+      "user_id": 4,
+      "snapshot_date": "2026-12-17",
+      "dim_academic_load": 68.0,
+      "dim_time_anxiety": 62.0,
+      "dim_self_efficacy": 56.0,
+      "dim_somatic_symptom": 45.0,
+      "dim_social_support": 58.0,
+      "overall_score": 61.2,
+      "warning_level": 1,
+      "matched_tags_json": [
+        "连续压力爬坡"
+      ],
+      "summary_note": "一周前处于轻度关注阶段，作息尚能维持在 6.5 小时以上。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "user_id": 4,
+      "snapshot_date": "2026-12-24",
+      "dim_academic_load": 52.62,
+      "dim_time_anxiety": 55.15,
+      "dim_self_efficacy": 41.48,
+      "dim_somatic_symptom": 77.37,
+      "dim_social_support": 66.31,
+      "overall_score": 55.31,
+      "warning_level": 0,
+      "matched_tags_json": [
+        "躯体化失眠高发"
+      ],
+      "summary_note": "当前综合压力指数为 55.3 分，整体心理与作息状态较为平稳。继续维持健康节奏，定期复测即可。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:24:29",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "user_id": 5,
+      "snapshot_date": "2026-12-23",
+      "dim_academic_load": 58.0,
+      "dim_time_anxiety": 56.0,
+      "dim_self_efficacy": 59.0,
+      "dim_somatic_symptom": 48.0,
+      "dim_social_support": 68.0,
+      "overall_score": 61.8,
+      "warning_level": 1,
+      "matched_tags_json": [
+        "自我效能感滑坡"
+      ],
+      "summary_note": "整体可控，轻度担心行测提速，保持节奏与复盘即可。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 4,
+      "user_id": 6,
+      "snapshot_date": "2026-12-22",
+      "dim_academic_load": 38.0,
+      "dim_time_anxiety": 34.0,
+      "dim_self_efficacy": 76.0,
+      "dim_somatic_symptom": 26.0,
+      "dim_social_support": 78.0,
+      "overall_score": 35.4,
+      "warning_level": 0,
+      "matched_tags_json": [
+        "作息稳健型",
+        "积极调适型"
+      ],
+      "summary_note": "学习作息均衡、自我效能感稳健，是健康备考的良好样本。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 5,
+      "user_id": 7,
+      "snapshot_date": "2026-12-24",
+      "dim_academic_load": 88.0,
+      "dim_time_anxiety": 91.0,
+      "dim_self_efficacy": 32.0,
+      "dim_somatic_symptom": 86.0,
+      "dim_social_support": 38.0,
+      "overall_score": 86.4,
+      "warning_level": 3,
+      "matched_tags_json": [
+        "冲刺期时间焦虑",
+        "躯体化失眠高发",
+        "模考成绩震荡敏感"
+      ],
+      "summary_note": "综合压力指数越过 85 分阈值，已触发红色高危预警并置顶派发至咨询师。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 6,
+      "user_id": 8,
+      "snapshot_date": "2026-12-21",
+      "dim_academic_load": 32.0,
+      "dim_time_anxiety": 28.0,
+      "dim_self_efficacy": 82.0,
+      "dim_somatic_symptom": 20.0,
+      "dim_social_support": 80.0,
+      "overall_score": 28.6,
+      "warning_level": 0,
+      "matched_tags_json": [
+        "作息稳健型",
+        "积极调适型"
+      ],
+      "summary_note": "早期备考节奏轻盈健康，社会支持充足。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 7,
+      "user_id": 9,
+      "snapshot_date": "2026-12-23",
+      "dim_academic_load": 42.0,
+      "dim_time_anxiety": 39.0,
+      "dim_self_efficacy": 70.0,
+      "dim_somatic_symptom": 30.0,
+      "dim_social_support": 72.0,
+      "overall_score": 42.0,
+      "warning_level": 0,
+      "matched_tags_json": [
+        "作息稳健型"
+      ],
+      "summary_note": "心态平稳，继续按周复盘保持即可。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 8,
+      "user_id": 10,
+      "snapshot_date": "2026-12-23",
+      "dim_academic_load": 90.0,
+      "dim_time_anxiety": 92.0,
+      "dim_self_efficacy": 24.0,
+      "dim_somatic_symptom": 88.0,
+      "dim_social_support": 28.0,
+      "overall_score": 92.8,
+      "warning_level": 3,
+      "matched_tags_json": [
+        "危机筛查重点关爱",
+        "躯体化失眠高发",
+        "备考社交孤立"
+      ],
+      "summary_note": "PHQ-9 第9题命中一票否决危机规则，已紧急上报并开启多方协同转介。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ],
+  "warning_rule": [
+    {
+      "id": 1,
+      "rule_code": "RULE_GREEN_NORMAL",
+      "rule_name": "绿色正常常态守护",
+      "warning_level": 0,
+      "score_min": 0.0,
+      "score_max": 60.0,
+      "window_days": 7,
+      "consecutive_days": 0,
+      "is_veto_rule": 0,
+      "condition_json": {
+        "note": "综合压力指数低于60且无异常波动"
+      },
+      "auto_action": "常态化鼓励与方法推荐",
+      "care_message_template": "你最近的备考状态整体稳健，记得保持喝水、规律睡眠与适当拉伸哦。",
+      "is_enabled": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "rule_code": "RULE_YELLOW_MILD",
+      "rule_name": "黄色轻度关注预警",
+      "warning_level": 1,
+      "score_min": 60.0,
+      "score_max": 75.0,
+      "window_days": 7,
+      "consecutive_days": 3,
+      "is_veto_rule": 0,
+      "condition_json": {
+        "rise_days_gte": 3
+      },
+      "auto_action": "站内关怀提醒并推送正念减压课程",
+      "care_message_template": "最近几天你的压力好像有一点点往上走，这很正常。不妨试试 5 分钟呼吸放松练习，给自己充充电。",
+      "is_enabled": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "rule_code": "RULE_ORANGE_MODERATE",
+      "rule_name": "橙色中度干预预警",
+      "warning_level": 2,
+      "score_min": 75.0,
+      "score_max": 85.0,
+      "window_days": 7,
+      "consecutive_days": 5,
+      "is_veto_rule": 0,
+      "condition_json": {
+        "sleep_abnormal_days_gte": 4
+      },
+      "auto_action": "自动生成预警工单并引导预约咨询师",
+      "care_message_template": "系统觉察到你近期承受了较大负荷。你不需要一个人扛下所有，随时可以在“咨询预约”中找老师聊聊。",
+      "is_enabled": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 4,
+      "rule_code": "RULE_RED_CRISIS",
+      "rule_name": "红色高危危机熔断",
+      "warning_level": 3,
+      "score_min": 85.0,
+      "score_max": 100.0,
+      "window_days": 7,
+      "consecutive_days": 0,
+      "is_veto_rule": 1,
+      "condition_json": {
+        "crisis_item_override": true
+      },
+      "auto_action": "一票否决置顶派单、展示援助热线并启动转介评估",
+      "care_message_template": "我们非常关心你此刻的感受。如果你正感到非常难熬，请立刻联系身边的老师或拨打 24 小时心理援助热线 400-161-9995 / 12356，我们始终在这里陪伴你。",
+      "is_enabled": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ],
+  "warning_ticket": [
+    {
+      "id": 1,
+      "ticket_no": "WT20261224001",
+      "student_id": 10,
+      "counselor_id": 2,
+      "warning_level": 3,
+      "trigger_source": "crisis_item",
+      "trigger_reason": "PHQ-9 总分 18 分且第 9 题危机筛查项命中，触发高危一票否决规则",
+      "trigger_score": 92.8,
+      "status": 6,
+      "priority": 4,
+      "due_at": "2026-12-24 02:00:00",
+      "closed_at": "2026-12-24 10:30:00",
+      "created_at": "2026-12-23 23:12:00",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "ticket_no": "WT20261224002",
+      "student_id": 7,
+      "counselor_id": 2,
+      "warning_level": 3,
+      "trigger_source": "assessment",
+      "trigger_reason": "GAD-7 重度焦虑（16分）+ PHQ-9（17分），综合压力指数 86.4 分",
+      "trigger_score": 86.4,
+      "status": 2,
+      "priority": 4,
+      "due_at": "2026-12-24 12:00:00",
+      "closed_at": null,
+      "created_at": "2026-12-24 08:26:00",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "ticket_no": "WT20261224003",
+      "student_id": 4,
+      "counselor_id": 2,
+      "warning_level": 2,
+      "trigger_source": "checkin_window",
+      "trigger_reason": "连续 5 天主观压力评分攀升（6→9分），且 PSS-10 达 26 分中度预警",
+      "trigger_score": 78.6,
+      "status": 1,
+      "priority": 3,
+      "due_at": "2026-12-25 10:00:00",
+      "closed_at": null,
+      "created_at": "2026-12-24 09:52:00",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 4,
+      "ticket_no": "WT20261223004",
+      "student_id": 5,
+      "counselor_id": 3,
+      "warning_level": 1,
+      "trigger_source": "checkin_window",
+      "trigger_reason": "考公中期复习阶段出现轻度情绪关注信号（综合压力指数 61.8 分）",
+      "trigger_score": 61.8,
+      "status": 3,
+      "priority": 2,
+      "due_at": "2026-12-26 18:00:00",
+      "closed_at": null,
+      "created_at": "2026-12-23 20:55:00",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 5,
+      "ticket_no": "WT20261220005",
+      "student_id": 6,
+      "counselor_id": null,
+      "warning_level": 2,
+      "trigger_source": "manual",
+      "trigger_reason": "历史演示：往期模考滑坡曾触发橙色预警，经干预评估已结案（此处用于展示待派发前/已结案状态）",
+      "trigger_score": 76.2,
+      "status": 5,
+      "priority": 2,
+      "due_at": "2026-12-21 12:00:00",
+      "closed_at": "2026-12-22 16:00:00",
+      "created_at": "2026-12-20 11:00:00",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 6,
+      "ticket_no": "WT20261224006",
+      "student_id": 9,
+      "counselor_id": null,
+      "warning_level": 1,
+      "trigger_source": "manual",
+      "trigger_reason": "待派发演示工单：系统检测到早期阶段偶发熬夜，等待管理员或咨询师认领回访",
+      "trigger_score": 60.5,
+      "status": 0,
+      "priority": 1,
+      "due_at": "2026-12-27 18:00:00",
+      "closed_at": null,
+      "created_at": "2026-12-24 11:10:00",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ],
+  "counselor_schedule": [
+    {
+      "id": 1,
+      "counselor_id": 2,
+      "schedule_date": "2026-12-24",
+      "start_time": "14:00",
+      "end_time": "15:00",
+      "consult_mode": "offline",
+      "location": "大学生心理健康中心 203 室",
+      "max_quota": 1,
+      "booked_count": 1,
+      "status": 2,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "counselor_id": 2,
+      "schedule_date": "2026-12-24",
+      "start_time": "16:00",
+      "end_time": "17:00",
+      "consult_mode": "online",
+      "location": "加密语音咨询室 #203",
+      "max_quota": 1,
+      "booked_count": 1,
+      "status": 2,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "counselor_id": 2,
+      "schedule_date": "2026-12-25",
+      "start_time": "09:30",
+      "end_time": "10:30",
+      "consult_mode": "offline",
+      "location": "大学生心理健康中心 203 室",
+      "max_quota": 2,
+      "booked_count": 0,
+      "status": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 4,
+      "counselor_id": 3,
+      "schedule_date": "2026-12-25",
+      "start_time": "15:00",
+      "end_time": "16:00",
+      "consult_mode": "online",
+      "location": "加密语音咨询室 #108",
+      "max_quota": 2,
+      "booked_count": 1,
+      "status": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ],
+  "appointment_record": [
+    {
+      "id": 1,
+      "student_id": 7,
+      "counselor_id": 2,
+      "schedule_id": 1,
+      "ticket_id": 2,
+      "status": 1,
+      "student_note": "考前心慌失眠很严重，想请林老师帮我稳住情绪。",
+      "cancel_reason": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "student_id": 4,
+      "counselor_id": 2,
+      "schedule_id": 2,
+      "ticket_id": 3,
+      "status": 0,
+      "student_note": "考研最后两天睡不着，做题老分神，想预约线上沟通。",
+      "cancel_reason": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "student_id": 5,
+      "counselor_id": 3,
+      "schedule_id": 4,
+      "ticket_id": 4,
+      "status": 1,
+      "student_note": "行测模考遇瓶颈期，希望能调整下复习节奏心态。",
+      "cancel_reason": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ],
+  "intervention_record": [
+    {
+      "id": 1,
+      "ticket_id": 1,
+      "counselor_id": 2,
+      "intervention_mode": "phone",
+      "summary": "第一时间致电完成安全评估与情绪稳固，确认考生当前人身安全，已同步征得协助并启动危机上报与校外专科医疗机构联动转介。",
+      "reassess_level": 3,
+      "conclusion": "refer",
+      "next_followup_at": "2026-12-24 18:00:00",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "ticket_id": 2,
+      "counselor_id": 2,
+      "intervention_mode": "phone",
+      "summary": "完成初步电话关爱，指导使用 4-7-8 腹式呼吸与短暂离开自习室散步降温，已确认今日下午 14:00 线下面谈。",
+      "reassess_level": 3,
+      "conclusion": "continue",
+      "next_followup_at": "2026-12-25 10:00:00",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "ticket_id": 5,
+      "counselor_id": 2,
+      "intervention_mode": "offline",
+      "summary": "复盘模考失利归因偏差，通过 CBT 思维记录表重建备考掌控感，复测 PSS-10 降至 11 分平稳区间。",
+      "reassess_level": 0,
+      "conclusion": "close",
+      "next_followup_at": null,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ],
+  "crisis_referral": [
+    {
+      "id": 1,
+      "ticket_id": 1,
+      "reporter_id": 2,
+      "crisis_level": 3,
+      "reason_detail": "考生 PHQ-9 第9题命中且伴随连续严重失眠与强烈无助感，符合高校心理危机一级响应条件，已完成首次安全稳固。",
+      "emergency_contact_notified": 1,
+      "referral_target": "市级精神卫生中心心理危机干预绿色通道",
+      "referral_status": 2,
+      "coordination_note": "2026-12-24 09:40 已联系辅导员与紧急联系人到校陪护，10:30 已完成专业机构首诊衔接。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ],
+  "resource_item": [
+    {
+      "id": 1,
+      "title": "考前 4-7-8 腹式呼吸快速降温引导",
+      "resource_type": "audio",
+      "category": "正念呼吸",
+      "summary": "吸气 4 秒、屏息 7 秒、呼气 8 秒，快速降低交感神经兴奋度与考前心悸。",
+      "content": "找一个舒适坐姿，双肩放松。鼻吸气 4 秒感受腹部隆起；轻柔屏息 7 秒；口呼气 8 秒像吹熄蜡烛般缓慢呼出。重复 4 个循环。",
+      "media_url": null,
+      "duration_minutes": 5,
+      "bind_tags_json": [
+        "tag_sprint_time_anxiety",
+        "tag_sleep_disruption"
+      ],
+      "is_published": 1,
+      "view_count": 326,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "title": "渐进式肌肉放松（PMR）助眠练习",
+      "resource_type": "audio",
+      "category": "肌肉放松",
+      "summary": "睡前逐一收紧再释放肩颈、手臂、腿部肌群，缓解备考久坐与失眠。",
+      "content": "按照双拳—双臂—耸肩—面部—腰腹—双腿的顺序，每组肌肉轻度绷紧 5 秒后彻底松开 15 秒，体会温暖沉重感。",
+      "media_url": null,
+      "duration_minutes": 12,
+      "bind_tags_json": [
+        "tag_sleep_disruption",
+        "tag_study_overload"
+      ],
+      "is_published": 1,
+      "view_count": 218,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "title": "打破“一战失败就全完了”的灾难化思维",
+      "resource_type": "article",
+      "category": "认知重构",
+      "summary": "用 CBT 认知重构三步法识别考公考研备考中的绝对化信念。",
+      "content": "第一步：捕捉自动负性想法；第二步：寻找反证与中性客观解释；第三步：写出一条更温和、更有行动力的替代陈述。",
+      "media_url": null,
+      "duration_minutes": 6,
+      "bind_tags_json": [
+        "tag_low_efficacy",
+        "tag_mock_fluctuation"
+      ],
+      "is_published": 1,
+      "view_count": 412,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 4,
+      "title": "考场 3 分钟脱敏锚定练习",
+      "resource_type": "exercise",
+      "category": "考前脱敏",
+      "summary": "提前在安全环境中模拟开考心跳加速场景，学会把注意力拉回笔尖与当下。",
+      "content": "闭眼想象拿到试卷的一刻，若感到心跳变快，默数教室里看到的 5 样物品、听到的 4 种声音、触碰到的 3 种质感。",
+      "media_url": null,
+      "duration_minutes": 3,
+      "bind_tags_json": [
+        "tag_sprint_time_anxiety"
+      ],
+      "is_published": 1,
+      "view_count": 189,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 5,
+      "title": "全国统一心理援助热线 12356 / 希望24热线",
+      "resource_type": "hotline",
+      "category": "援助热线",
+      "summary": "若您正在经历难以独自承受的痛苦或危机，请随时拨打免费专业援助热线。",
+      "content": "全国统一心理援助热线：12356（24小时）；希望24热线：400-161-9995（24小时）；北京心理危机研究与干预中心：010-82951332。非医疗诊断替代，紧急生命危险请立即拨打 120 或 110。",
+      "media_url": null,
+      "duration_minutes": 0,
+      "bind_tags_json": [
+        "tag_crisis_alert"
+      ],
+      "is_published": 1,
+      "view_count": 560,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 6,
+      "title": "备考长期独处如何重建低耗社交支持",
+      "resource_type": "article",
+      "category": "社会支持",
+      "summary": "分享不耗能的 10 分钟亲友联结与研友打卡方式，减少闭关孤立感。",
+      "content": "每天不必长聊，只需给家人或朋友发一句今日生活小事，或晚饭后与同学并肩散步 15 分钟，就能有效缓冲孤独压力。",
+      "media_url": null,
+      "duration_minutes": 5,
+      "bind_tags_json": [
+        "tag_social_isolation"
+      ],
+      "is_published": 1,
+      "view_count": 145,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ],
+  "resource_practice_log": [
+    {
+      "id": 1,
+      "user_id": 4,
+      "resource_id": 1,
+      "completed_minutes": 5,
+      "mood_after_score": 7,
+      "note": "睡前跟着做了四轮，心跳确实慢了一点。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "user_id": 5,
+      "resource_id": 3,
+      "completed_minutes": 6,
+      "mood_after_score": 8,
+      "note": "写完替代想法后感觉没那么纠结这次行测分数了。",
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ],
+  "notification_message": [
+    {
+      "id": 1,
+      "user_id": 4,
+      "msg_type": "warning_care",
+      "title": "一份给冲刺期你的温暖提醒",
+      "content": "我们留意到你近期压力评分持续上升，辛苦了。你随时可以在“咨询预约”中选择方便的时间与林老师聊聊，也可以先试试 5 分钟呼吸放松。",
+      "is_read": 0,
+      "related_biz_type": "warning_ticket",
+      "related_biz_id": 3,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "user_id": 4,
+      "msg_type": "push_article",
+      "title": "为你推荐：考前 4-7-8 腹式呼吸练习",
+      "content": "结合你近期的作息与情绪记录，推荐在睡前花 5 分钟做一组呼吸放松，帮助身体尽快降温入睡。",
+      "is_read": 0,
+      "related_biz_type": "resource_item",
+      "related_biz_id": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "user_id": 5,
+      "msg_type": "appointment",
+      "title": "咨询预约已确认提醒",
+      "content": "你预约的陈老师线上语音咨询（2026-12-25 15:00-16:00）已确认，届时请保持网络畅通。",
+      "is_read": 1,
+      "related_biz_type": "appointment_record",
+      "related_biz_id": 3,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 4,
+      "user_id": 2,
+      "msg_type": "ticket_task",
+      "title": "新的橙色中度预警工单待认领",
+      "content": "工单 WT20261224003 已进入你的待认领队列，请在 2026-12-25 10:00 前完成首次关怀响应。",
+      "is_read": 0,
+      "related_biz_type": "warning_ticket",
+      "related_biz_id": 3,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 5,
+      "user_id": 2,
+      "msg_type": "ticket_task",
+      "title": "高危危机工单已完成协同转介",
+      "content": "工单 WT20261224001 的转介记录已归档，请按计划于今日 18:00 完成后续回访登记。",
+      "is_read": 1,
+      "related_biz_type": "crisis_referral",
+      "related_biz_id": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 6,
+      "user_id": 4,
+      "msg_type": "push_article",
+      "title": "关于本次 PSS-10 测评的小提示",
+      "content": "建议拆分每日任务清单，尝试每天 10 分钟正念呼吸练习并保证 7 小时睡眠。",
+      "is_read": 0,
+      "related_biz_type": "assessment_record",
+      "related_biz_id": 11,
+      "created_at": "2026-12-24 16:23:59",
+      "updated_at": "2026-12-24 16:23:59",
+      "is_deleted": 0
+    }
+  ],
+  "audit_log": [
+    {
+      "id": 1,
+      "operator_id": 1,
+      "operator_username": "admin",
+      "operator_role": "admin",
+      "module_name": "策略配置",
+      "action_type": "update_rule",
+      "target_table": "warning_rule",
+      "target_id": "RULE_RED_CRISIS",
+      "request_path": "/api/v1/admin/warning-rules/4",
+      "client_ip": "127.0.0.1",
+      "detail_json": {
+        "note": "启用 PHQ-9 第9题一票否决危机熔断",
+        "after": 1,
+        "field": "is_veto_rule",
+        "before": 0
+      },
+      "is_high_risk": 1,
+      "created_at": "2026-12-20 10:00:00",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 2,
+      "operator_id": 2,
+      "operator_username": "counselor",
+      "operator_role": "counselor",
+      "module_name": "危机转介",
+      "action_type": "create_referral",
+      "target_table": "crisis_referral",
+      "target_id": "1",
+      "request_path": "/api/v1/crisis-referrals",
+      "client_ip": "127.0.0.1",
+      "detail_json": {
+        "ticket_no": "WT20261224001",
+        "student_masked": "欧阳*",
+        "referral_status": 2
+      },
+      "is_high_risk": 1,
+      "created_at": "2026-12-24 10:30:00",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 3,
+      "operator_id": 2,
+      "operator_username": "counselor",
+      "operator_role": "counselor",
+      "module_name": "隐私脱敏",
+      "action_type": "view_sensitive",
+      "target_table": "warning_ticket",
+      "target_id": "3",
+      "request_path": "/api/v1/demo/counselor/tickets",
+      "client_ip": "127.0.0.1",
+      "detail_json": {
+        "unmasked": true,
+        "privacy_level": 1,
+        "warning_level": 2,
+        "student_masked": "张*"
+      },
+      "is_high_risk": 1,
+      "created_at": "2026-12-24 10:45:00",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 4,
+      "operator_id": 1,
+      "operator_username": "admin",
+      "operator_role": "admin",
+      "module_name": "态势看板",
+      "action_type": "view_overview",
+      "target_table": "user_stress_profile",
+      "target_id": "aggregate",
+      "request_path": "/api/v1/demo/admin/overview",
+      "client_ip": "127.0.0.1",
+      "detail_json": {
+        "mode": "aggregate_only",
+        "contains_pii": false
+      },
+      "is_high_risk": 0,
+      "created_at": "2026-12-24 11:00:00",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    },
+    {
+      "id": 5,
+      "operator_id": 1,
+      "operator_username": "admin",
+      "operator_role": "admin",
+      "module_name": "登录认证",
+      "action_type": "login",
+      "target_table": "sys_user",
+      "target_id": "1",
+      "request_path": "/api/v1/auth/login",
+      "client_ip": "127.0.0.1",
+      "detail_json": {
+        "role_code": "admin"
+      },
+      "is_high_risk": 0,
+      "created_at": "2026-12-24 16:09:06",
+      "updated_at": "2026-12-24 16:09:06",
+      "is_deleted": 0
+    },
+    {
+      "id": 6,
+      "operator_id": 2,
+      "operator_username": "counselor",
+      "operator_role": "counselor",
+      "module_name": "登录认证",
+      "action_type": "login",
+      "target_table": "sys_user",
+      "target_id": "2",
+      "request_path": "/api/v1/auth/login",
+      "client_ip": "127.0.0.1",
+      "detail_json": {
+        "role_code": "counselor"
+      },
+      "is_high_risk": 0,
+      "created_at": "2026-12-24 16:09:07",
+      "updated_at": "2026-12-24 16:09:07",
+      "is_deleted": 0
+    },
+    {
+      "id": 7,
+      "operator_id": 4,
+      "operator_username": "student",
+      "operator_role": "student",
+      "module_name": "登录认证",
+      "action_type": "login",
+      "target_table": "sys_user",
+      "target_id": "4",
+      "request_path": "/api/v1/auth/login",
+      "client_ip": "127.0.0.1",
+      "detail_json": {
+        "role_code": "student"
+      },
+      "is_high_risk": 0,
+      "created_at": "2026-12-24 16:09:07",
+      "updated_at": "2026-12-24 16:09:07",
+      "is_deleted": 0
+    },
+    {
+      "id": 8,
+      "operator_id": 2,
+      "operator_username": "counselor",
+      "operator_role": "counselor",
+      "module_name": "预警工单",
+      "action_type": "query_tickets",
+      "target_table": "warning_ticket",
+      "target_id": "list",
+      "request_path": "/api/v1/counselor/tickets",
+      "client_ip": "127.0.0.1",
+      "detail_json": {
+        "count": 6,
+        "only_mine": false
+      },
+      "is_high_risk": 1,
+      "created_at": "2026-12-24 16:09:07",
+      "updated_at": "2026-12-24 16:09:07",
+      "is_deleted": 0
+    },
+    {
+      "id": 9,
+      "operator_id": 4,
+      "operator_username": "student",
+      "operator_role": "student",
+      "module_name": "登录认证",
+      "action_type": "login",
+      "target_table": "sys_user",
+      "target_id": "4",
+      "request_path": "/api/v1/auth/login",
+      "client_ip": "127.0.0.1",
+      "detail_json": {
+        "role_code": "student"
+      },
+      "is_high_risk": 0,
+      "created_at": "2026-12-24 16:23:08",
+      "updated_at": "2026-12-24 16:23:08",
+      "is_deleted": 0
+    },
+    {
+      "id": 10,
+      "operator_id": 1,
+      "operator_username": "admin",
+      "operator_role": "admin",
+      "module_name": "登录认证",
+      "action_type": "login",
+      "target_table": "sys_user",
+      "target_id": "1",
+      "request_path": "/api/v1/auth/login",
+      "client_ip": "127.0.0.1",
+      "detail_json": {
+        "role_code": "admin"
+      },
+      "is_high_risk": 0,
+      "created_at": "2026-12-24 16:25:13",
+      "updated_at": "2026-12-24 16:25:13",
+      "is_deleted": 0
+    },
+    {
+      "id": 11,
+      "operator_id": 1,
+      "operator_username": "admin",
+      "operator_role": "admin",
+      "module_name": "预警工单",
+      "action_type": "query_tickets",
+      "target_table": "warning_ticket",
+      "target_id": "list",
+      "request_path": "/api/v1/counselor/tickets",
+      "client_ip": "127.0.0.1",
+      "detail_json": {
+        "count": 6,
+        "only_mine": false
+      },
+      "is_high_risk": 1,
+      "created_at": "2026-12-24 16:25:18",
+      "updated_at": "2026-12-24 16:25:18",
+      "is_deleted": 0
+    }
+  ],
+  "scoring_model_config": [
+    {
+      "id": 1,
+      "model_code": "DEFAULT_PROFILE_MODEL",
+      "model_name": "考公考研五维加权融合压力模型 v1.0",
+      "weight_load": 0.25,
+      "weight_time": 0.25,
+      "weight_efficacy": 0.2,
+      "weight_soma": 0.15,
+      "weight_support": 0.15,
+      "scale_blend_ratio": 0.55,
+      "behavior_blend_ratio": 0.45,
+      "formula_note": "综合压力指数 = w_load*学业负荷 + w_time*时间焦虑 + w_efficacy*(100-自我效能) + w_soma*躯体症状 + w_support*(100-社会支持)，其中五维分值由主观量表(55%)与近7天打卡/作息/模考行为(45%)融合归一化得到。",
+      "is_active": 1,
+      "created_at": "2026-12-24 16:08:47",
+      "updated_at": "2026-12-24 16:08:47",
+      "is_deleted": 0
+    }
+  ]
+}

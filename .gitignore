@@ -42,7 +42,9 @@ Desktop.ini
 *.db
 *.sqlite
 *.sqlite3
-data/
+/data/
+/backend/data/
+!backend/app/data/
 
 # ---------- 5. 前端构建产物与桌面客户端打包大文件 ----------
 dist/
