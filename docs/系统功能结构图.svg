@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1928" height="614" viewBox="0 0 1928 614">
+  <style>
+    .box { fill: #FFFFFF; stroke: #000000; stroke-width: 1.5; shape-rendering: crispEdges; }
+    .conn { fill: none; stroke: #000000; stroke-width: 1.5; shape-rendering: crispEdges; }
+    .t-root { font-family: 'Microsoft YaHei', 'SimHei', sans-serif; font-size: 23px; font-weight: 700; fill: #000000; }
+    .t-role { font-family: 'Microsoft YaHei', 'SimHei', sans-serif; font-size: 20px; font-weight: 700; fill: #000000; }
+    .t-mod { font-family: 'Microsoft YaHei', 'SimHei', sans-serif; font-size: 17px; font-weight: 700; fill: #000000; }
+    .t-leaf { font-family: 'Microsoft YaHei', 'SimSun', sans-serif; font-size: 17px; font-weight: 400; fill: #000000; }
+  </style>
+  <rect x="0" y="0" width="1928" height="614" fill="#FFFFFF" />
+  <line x1="982.5" y1="134" x2="982.5" y2="164" class="conn" />
+  <line x1="415.0" y1="164" x2="1550.0" y2="164" class="conn" />
+  <line x1="415.0" y1="164" x2="415.0" y2="192" class="conn" />
+  <line x1="415.0" y1="248" x2="415.0" y2="278" class="conn" />
+  <line x1="130.0" y1="278" x2="700.0" y2="278" class="conn" />
+  <line x1="130.0" y1="278" x2="130.0" y2="306" class="conn" />
+  <line x1="130.0" y1="364" x2="130.0" y2="392" class="conn" />
+  <line x1="72.0" y1="392" x2="188.0" y2="392" class="conn" />
+  <line x1="72.0" y1="392" x2="72.0" y2="418" class="conn" />
+  <line x1="130.0" y1="392" x2="130.0" y2="418" class="conn" />
+  <line x1="188.0" y1="392" x2="188.0" y2="418" class="conn" />
+  <line x1="320.0" y1="278" x2="320.0" y2="306" class="conn" />
+  <line x1="320.0" y1="364" x2="320.0" y2="392" class="conn" />
+  <line x1="262.0" y1="392" x2="378.0" y2="392" class="conn" />
+  <line x1="262.0" y1="392" x2="262.0" y2="418" class="conn" />
+  <line x1="320.0" y1="392" x2="320.0" y2="418" class="conn" />
+  <line x1="378.0" y1="392" x2="378.0" y2="418" class="conn" />
+  <line x1="510.0" y1="278" x2="510.0" y2="306" class="conn" />
+  <line x1="510.0" y1="364" x2="510.0" y2="392" class="conn" />
+  <line x1="452.0" y1="392" x2="568.0" y2="392" class="conn" />
+  <line x1="452.0" y1="392" x2="452.0" y2="418" class="conn" />
+  <line x1="510.0" y1="392" x2="510.0" y2="418" class="conn" />
+  <line x1="568.0" y1="392" x2="568.0" y2="418" class="conn" />
+  <line x1="700.0" y1="278" x2="700.0" y2="306" class="conn" />
+  <line x1="700.0" y1="364" x2="700.0" y2="392" class="conn" />
+  <line x1="642.0" y1="392" x2="758.0" y2="392" class="conn" />
+  <line x1="642.0" y1="392" x2="642.0" y2="418" class="conn" />
+  <line x1="700.0" y1="392" x2="700.0" y2="418" class="conn" />
+  <line x1="758.0" y1="392" x2="758.0" y2="418" class="conn" />
+  <line x1="1001.0" y1="164" x2="1001.0" y2="192" class="conn" />
+  <line x1="1001.0" y1="248" x2="1001.0" y2="278" class="conn" />
+  <line x1="906.0" y1="278" x2="1096.0" y2="278" class="conn" />
+  <line x1="906.0" y1="278" x2="906.0" y2="306" class="conn" />
+  <line x1="906.0" y1="364" x2="906.0" y2="392" class="conn" />
+  <line x1="848.0" y1="392" x2="964.0" y2="392" class="conn" />
+  <line x1="848.0" y1="392" x2="848.0" y2="418" class="conn" />
+  <line x1="906.0" y1="392" x2="906.0" y2="418" class="conn" />
+  <line x1="964.0" y1="392" x2="964.0" y2="418" class="conn" />
+  <line x1="1096.0" y1="278" x2="1096.0" y2="306" class="conn" />
+  <line x1="1096.0" y1="364" x2="1096.0" y2="392" class="conn" />
+  <line x1="1038.0" y1="392" x2="1154.0" y2="392" class="conn" />
+  <line x1="1038.0" y1="392" x2="1038.0" y2="418" class="conn" />
+  <line x1="1096.0" y1="392" x2="1096.0" y2="418" class="conn" />
+  <line x1="1154.0" y1="392" x2="1154.0" y2="418" class="conn" />
+  <line x1="1550.0" y1="164" x2="1550.0" y2="192" class="conn" />
+  <line x1="1550.0" y1="248" x2="1550.0" y2="278" class="conn" />
+  <line x1="1331.0" y1="278" x2="1769.0" y2="278" class="conn" />
+  <line x1="1331.0" y1="278" x2="1331.0" y2="306" class="conn" />
+  <line x1="1331.0" y1="364" x2="1331.0" y2="392" class="conn" />
+  <line x1="1244.0" y1="392" x2="1418.0" y2="392" class="conn" />
+  <line x1="1244.0" y1="392" x2="1244.0" y2="418" class="conn" />
+  <line x1="1302.0" y1="392" x2="1302.0" y2="418" class="conn" />
+  <line x1="1360.0" y1="392" x2="1360.0" y2="418" class="conn" />
+  <line x1="1418.0" y1="392" x2="1418.0" y2="418" class="conn" />
+  <line x1="1550.0" y1="278" x2="1550.0" y2="306" class="conn" />
+  <line x1="1550.0" y1="364" x2="1550.0" y2="392" class="conn" />
+  <line x1="1492.0" y1="392" x2="1608.0" y2="392" class="conn" />
+  <line x1="1492.0" y1="392" x2="1492.0" y2="418" class="conn" />
+  <line x1="1550.0" y1="392" x2="1550.0" y2="418" class="conn" />
+  <line x1="1608.0" y1="392" x2="1608.0" y2="418" class="conn" />
+  <line x1="1769.0" y1="278" x2="1769.0" y2="306" class="conn" />
+  <line x1="1769.0" y1="364" x2="1769.0" y2="392" class="conn" />
+  <line x1="1682.0" y1="392" x2="1856.0" y2="392" class="conn" />
+  <line x1="1682.0" y1="392" x2="1682.0" y2="418" class="conn" />
+  <line x1="1740.0" y1="392" x2="1740.0" y2="418" class="conn" />
+  <line x1="1798.0" y1="392" x2="1798.0" y2="418" class="conn" />
+  <line x1="1856.0" y1="392" x2="1856.0" y2="418" class="conn" />
+  <rect x="772.5" y="46" width="420" height="88" class="box" />
+  <text x="982.5" y="74.0" text-anchor="middle" dominant-baseline="central" class="t-root">面向考公考研群体的</text>
+  <text x="982.5" y="106.0" text-anchor="middle" dominant-baseline="central" class="t-root">压力画像与心理预警系统</text>
+  <rect x="317.0" y="192" width="196" height="56" class="box" />
+  <text x="415.0" y="220.0" text-anchor="middle" dominant-baseline="central" class="t-role">考生端</text>
+  <rect x="48" y="306" width="164" height="58" class="box" />
+  <text x="130.0" y="335.0" text-anchor="middle" dominant-baseline="central" class="t-mod">账号与档案</text>
+  <rect x="48" y="418" width="48" height="148" class="box" />
+  <text x="72.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">注</text>
+  <text x="72.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">册</text>
+  <text x="72.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">登</text>
+  <text x="72.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">录</text>
+  <rect x="106" y="418" width="48" height="148" class="box" />
+  <text x="130.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">考</text>
+  <text x="130.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">试</text>
+  <text x="130.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">类</text>
+  <text x="130.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">型</text>
+  <rect x="164" y="418" width="48" height="148" class="box" />
+  <text x="188.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">备</text>
+  <text x="188.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">考</text>
+  <text x="188.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">作</text>
+  <text x="188.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">息</text>
+  <rect x="238" y="306" width="164" height="58" class="box" />
+  <text x="320.0" y="335.0" text-anchor="middle" dominant-baseline="central" class="t-mod">测评与记录</text>
+  <rect x="238" y="418" width="48" height="148" class="box" />
+  <text x="262.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">量</text>
+  <text x="262.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">表</text>
+  <text x="262.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">测</text>
+  <text x="262.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">评</text>
+  <rect x="296" y="418" width="48" height="148" class="box" />
+  <text x="320.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">压</text>
+  <text x="320.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">力</text>
+  <text x="320.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">打</text>
+  <text x="320.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">卡</text>
+  <rect x="354" y="418" width="48" height="148" class="box" />
+  <text x="378.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">回</text>
+  <text x="378.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">顾</text>
+  <text x="378.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">小</text>
+  <text x="378.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">记</text>
+  <rect x="428" y="306" width="164" height="58" class="box" />
+  <text x="510.0" y="335.0" text-anchor="middle" dominant-baseline="central" class="t-mod">画像与预警</text>
+  <rect x="428" y="418" width="48" height="148" class="box" />
+  <text x="452.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">压</text>
+  <text x="452.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">力</text>
+  <text x="452.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">画</text>
+  <text x="452.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">像</text>
+  <rect x="486" y="418" width="48" height="148" class="box" />
+  <text x="510.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">趋</text>
+  <text x="510.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">势</text>
+  <text x="510.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">预</text>
+  <text x="510.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">警</text>
+  <rect x="544" y="418" width="48" height="148" class="box" />
+  <text x="568.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">报</text>
+  <text x="568.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">告</text>
+  <text x="568.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">解</text>
+  <text x="568.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">读</text>
+  <rect x="618" y="306" width="164" height="58" class="box" />
+  <text x="700.0" y="335.0" text-anchor="middle" dominant-baseline="central" class="t-mod">调适与隐私</text>
+  <rect x="618" y="418" width="48" height="148" class="box" />
+  <text x="642.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">呼</text>
+  <text x="642.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">吸</text>
+  <text x="642.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">训</text>
+  <text x="642.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">练</text>
+  <rect x="676" y="418" width="48" height="148" class="box" />
+  <text x="700.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">疏</text>
+  <text x="700.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">导</text>
+  <text x="700.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">推</text>
+  <text x="700.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">送</text>
+  <rect x="734" y="418" width="48" height="148" class="box" />
+  <text x="758.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">隐</text>
+  <text x="758.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">私</text>
+  <text x="758.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">授</text>
+  <text x="758.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">权</text>
+  <rect x="903.0" y="192" width="196" height="56" class="box" />
+  <text x="1001.0" y="220.0" text-anchor="middle" dominant-baseline="central" class="t-role">心理咨询师端</text>
+  <rect x="824" y="306" width="164" height="58" class="box" />
+  <text x="906.0" y="335.0" text-anchor="middle" dominant-baseline="central" class="t-mod">派发与预约</text>
+  <rect x="824" y="418" width="48" height="148" class="box" />
+  <text x="848.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">预</text>
+  <text x="848.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">警</text>
+  <text x="848.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">名</text>
+  <text x="848.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">单</text>
+  <rect x="882" y="418" width="48" height="148" class="box" />
+  <text x="906.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">任</text>
+  <text x="906.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">务</text>
+  <text x="906.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">派</text>
+  <text x="906.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">发</text>
+  <rect x="940" y="418" width="48" height="148" class="box" />
+  <text x="964.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">排</text>
+  <text x="964.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">班</text>
+  <text x="964.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">预</text>
+  <text x="964.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">约</text>
+  <rect x="1014" y="306" width="164" height="58" class="box" />
+  <text x="1096.0" y="335.0" text-anchor="middle" dominant-baseline="central" class="t-mod">干预与转介</text>
+  <rect x="1014" y="418" width="48" height="148" class="box" />
+  <text x="1038.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">过</text>
+  <text x="1038.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">程</text>
+  <text x="1038.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">记</text>
+  <text x="1038.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">录</text>
+  <rect x="1072" y="418" width="48" height="148" class="box" />
+  <text x="1096.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">闭</text>
+  <text x="1096.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">环</text>
+  <text x="1096.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">跟</text>
+  <text x="1096.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">踪</text>
+  <rect x="1130" y="418" width="48" height="148" class="box" />
+  <text x="1154.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">危</text>
+  <text x="1154.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">机</text>
+  <text x="1154.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">转</text>
+  <text x="1154.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">介</text>
+  <rect x="1452.0" y="192" width="196" height="56" class="box" />
+  <text x="1550.0" y="220.0" text-anchor="middle" dominant-baseline="central" class="t-role">系统管理端</text>
+  <rect x="1220" y="306" width="222" height="58" class="box" />
+  <text x="1331.0" y="335.0" text-anchor="middle" dominant-baseline="central" class="t-mod">题库与规则</text>
+  <rect x="1220" y="418" width="48" height="148" class="box" />
+  <text x="1244.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">量</text>
+  <text x="1244.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">表</text>
+  <text x="1244.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">题</text>
+  <text x="1244.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">库</text>
+  <rect x="1278" y="418" width="48" height="148" class="box" />
+  <text x="1302.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">评</text>
+  <text x="1302.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">分</text>
+  <text x="1302.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">模</text>
+  <text x="1302.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">型</text>
+  <rect x="1336" y="418" width="48" height="148" class="box" />
+  <text x="1360.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">预</text>
+  <text x="1360.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">警</text>
+  <text x="1360.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">策</text>
+  <text x="1360.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">略</text>
+  <rect x="1394" y="418" width="48" height="148" class="box" />
+  <text x="1418.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">标</text>
+  <text x="1418.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">签</text>
+  <text x="1418.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">体</text>
+  <text x="1418.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">系</text>
+  <rect x="1468" y="306" width="164" height="58" class="box" />
+  <text x="1550.0" y="335.0" text-anchor="middle" dominant-baseline="central" class="t-mod">资源与态势</text>
+  <rect x="1468" y="418" width="48" height="148" class="box" />
+  <text x="1492.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">资</text>
+  <text x="1492.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">源</text>
+  <text x="1492.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">管</text>
+  <text x="1492.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">理</text>
+  <rect x="1526" y="418" width="48" height="148" class="box" />
+  <text x="1550.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">态</text>
+  <text x="1550.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">势</text>
+  <text x="1550.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">看</text>
+  <text x="1550.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">板</text>
+  <rect x="1584" y="418" width="48" height="148" class="box" />
+  <text x="1608.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">报</text>
+  <text x="1608.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">表</text>
+  <text x="1608.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">导</text>
+  <text x="1608.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">出</text>
+  <rect x="1658" y="306" width="222" height="58" class="box" />
+  <text x="1769.0" y="335.0" text-anchor="middle" dominant-baseline="central" class="t-mod">权限与安全</text>
+  <rect x="1658" y="418" width="48" height="148" class="box" />
+  <text x="1682.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">权</text>
+  <text x="1682.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">限</text>
+  <text x="1682.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">管</text>
+  <text x="1682.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">控</text>
+  <rect x="1716" y="418" width="48" height="148" class="box" />
+  <text x="1740.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">数</text>
+  <text x="1740.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">据</text>
+  <text x="1740.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">脱</text>
+  <text x="1740.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">敏</text>
+  <rect x="1774" y="418" width="48" height="148" class="box" />
+  <text x="1798.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">操</text>
+  <text x="1798.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">作</text>
+  <text x="1798.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">审</text>
+  <text x="1798.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">计</text>
+  <rect x="1832" y="418" width="48" height="148" class="box" />
+  <text x="1856.0" y="451.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">安</text>
+  <text x="1856.0" y="478.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">全</text>
+  <text x="1856.0" y="505.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">测</text>
+  <text x="1856.0" y="532.5" text-anchor="middle" dominant-baseline="central" class="t-leaf">试</text>
+</svg>

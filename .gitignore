@@ -1,0 +1,65 @@
+# ============================================================
+# 备考守护（面向考公考研群体的压力画像与心理预警系统）
+# Git 忽略规则（严格保护私密配置、过滤依赖缓存与大体积打包产物）
+# ============================================================
+
+# ---------- 1. 敏感环境变量与密钥 ----------
+.env
+*.env
+.env.*
+backend/.env
+!backend/.env.example
+!frontend/.env.standalone
+*.pem
+*.key
+
+# ---------- 2. 依赖目录与虚拟环境 ----------
+node_modules/
+frontend/node_modules/
+.venv/
+venv/
+env/
+backend/.venv/
+backend/venv/
+
+# ---------- 3. 编译缓存与运行时临时文件 ----------
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.vite/
+frontend/.vite/
+*.log
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ---------- 4. 本地运行时数据库文件 ----------
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# ---------- 5. 前端构建产物与桌面客户端打包大文件 ----------
+dist/
+dist-standalone/
+frontend/dist/
+frontend/dist-standalone/
+dist_release/
+build_pyinstaller/
+backend/build_pyinstaller/
+*.exe
+*.zip
+*.7z
+*.rar
+*.spec
+
+# ---------- 6. 编辑器与 IDE 配置 ----------
+.vscode/
+.idea/
+*.swp
+*.swo

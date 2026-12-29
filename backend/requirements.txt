@@ -1,0 +1,29 @@
+# 面向考公考研群体的压力画像与心理预警系统 - 后端依赖清单（Python 3.11+）
+
+# Web 框架与异步服务器
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+
+# 数据校验与配置管理
+pydantic>=2.9.0,<3.0.0
+pydantic-settings>=2.6.0,<3.0.0
+
+# 数据库 ORM 与异步驱动（MySQL + 免安装打包版内置 SQLite）
+sqlalchemy[asyncio]>=2.0.36,<3.0.0
+aiomysql>=0.2.0,<1.0.0
+aiosqlite>=0.20.0,<1.0.0
+cryptography>=43.0.0
+
+# Redis 异步客户端（可选，未启动时自动优雅降级至内存缓存）
+redis>=5.2.0,<6.0.0
+
+# 安全鉴权（JWT 与原生 bcrypt，避免旧版 passlib 兼容性问题）
+PyJWT>=2.9.0,<3.0.0
+bcrypt>=4.2.0,<5.0.0
+
+# 环境变量加载与文件上传（CSV 批量导入必需）
+python-dotenv>=1.0.1,<2.0.0
+python-multipart>=0.0.12,<1.0.0
+
+# 自动化单元测试（开发可选）
+pytest>=8.3.0,<9.0.0
